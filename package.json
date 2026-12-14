@@ -1,0 +1,24 @@
+{
+  "name": "playwrightbasic",
+  "version": "1.0.0",
+  "description": "**Playwright Basic**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mlourencepanaligan-cyber/Playwright-Basic.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mlourencepanaligan-cyber/Playwright-Basic/issues"
+  },
+  "homepage": "https://github.com/mlourencepanaligan-cyber/Playwright-Basic#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
